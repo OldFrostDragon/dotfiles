@@ -338,6 +338,7 @@ color "    Tested-by"		yellow	default
 color "    Reviewed-by"		yellow	default
 color default			default	default	normal
 color cursor			black	green	bold
+color cursor-blur		black	green
 color status			green	default
 color delimiter			magenta	default
 color date			cyan	default
@@ -351,7 +352,7 @@ color file			default	default
 color grep.file			cyan	default
 color file-size			default	default
 color line-number		cyan	default
-color title-blur		white	blue
+color title-blur		black	blue
 color title-focus		black	blue	bold
 color main-commit		default	default
 color main-tag			magenta	default	bold
@@ -410,4 +411,3 @@ set git-colors = \
 	status.updated=stat-staged \
 	status.changed=stat-unstaged \
 	status.untracked=stat-untracked
-
