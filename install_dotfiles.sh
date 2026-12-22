@@ -161,6 +161,12 @@ install_dotfiles () {
   link_file "$DOTFILES_ROOT/kitty.conf" "$HOME/.config/kitty/kitty.conf"
   link_file "$DOTFILES_ROOT/fish/config.fish" "$HOME/.config/fish/config.fish"
   link_file "$DOTFILES_ROOT/fish/fish_plugins" "$HOME/.config/fish/fish_plugins"
+  link_file "$DOTFILES_ROOT/doom.d/config.el" "$HOME/.doom.d/config.el"
+  link_file "$DOTFILES_ROOT/doom.d/custom.el" "$HOME/.doom.d/custom.el"
+  link_file "$DOTFILES_ROOT/doom.d/init.el" "$HOME/.doom.d/init.el"
+  link_file "$DOTFILES_ROOT/doom.d/packages.el" "$HOME/.doom.d/packages.el"
+  link_file "$DOTFILES_ROOT/doom.d/aspell.en.pws" "$HOME/.doom.d/aspell.en.pws"
+  link_file "$DOTFILES_ROOT/doom.d/en-custom-dict.txt" "$HOME/.doom.d/en-custom-dict.txt"
 
   # macos uses zsh by default. Make it compatible with emacs
   if $OS_IS_DARWIN; then
