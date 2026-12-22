@@ -1,0 +1,12 @@
+personal_ws-1.1 en 11 utf-8
+backends
+freertos
+libuv
+miscompilations
+stdarg
+stdatomic
+stddef
+stdint
+stdlib
+strtok
+sublicense
